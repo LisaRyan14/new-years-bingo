@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Year's Resolution Bingo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎯 New Year's Resolution Bingo</h1>
+            <p class="subtitle">Create your personalized bingo card with 24 resolutions!</p>
+        </header>
+
+        <main>
+            <!-- Account Section -->
+            <section class="account-section" id="accountSection">
+                <div class="account-container">
+                    <h2>Welcome!</h2>
+                    <p class="account-subtitle">Sign in or create an account to save your resolutions</p>
+                    
+                    <div class="account-form">
+                        <div class="form-group">
+                            <label for="accountName">Name:</label>
+                            <input 
+                                type="text" 
+                                id="accountName" 
+                                placeholder="Enter your name"
+                                maxlength="50"
+                            >
+                        </div>
+                        <div class="account-buttons">
+                            <button id="loginBtn" class="btn btn-primary">Sign In / Create Account</button>
+                        </div>
+                    </div>
+                    
+                    <div class="account-list" id="accountList" style="display: none;">
+                        <h3>Switch Account</h3>
+                        <div id="accountsList"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Resolution Input Section -->
+            <section class="input-section" id="inputSection" style="display: none;">
+                <div class="user-header">
+                    <div class="user-info">
+                        <span class="user-name" id="userNameDisplay">Guest</span>
+                        <button id="switchAccountBtn" class="btn btn-secondary btn-small">Switch Account</button>
+                    </div>
+                </div>
+                <h2>Add Your Resolutions</h2>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                    <span class="progress-text" id="progressText">0 / 24 resolutions added</span>
+                </div>
+                <div class="remaining-counter" id="remainingCounter">24 more resolutions needed</div>
+                
+                <div class="input-group">
+                    <input 
+                        type="text" 
+                        id="resolutionInput" 
+                        placeholder="Enter a resolution (e.g., 'Exercise 3 times a week')"
+                        maxlength="100"
+                    >
+                    <button id="addBtn" class="btn btn-primary">Add Resolution</button>
+                </div>
+
+                <div class="resolutions-list" id="resolutionsList">
+                    <!-- Resolutions will be dynamically added here -->
+                </div>
+
+                <div class="actions">
+                    <button id="generateBtn" class="btn btn-success" disabled>Generate Bingo Card</button>
+                    <button id="clearBtn" class="btn btn-danger">Clear All</button>
+                </div>
+            </section>
+
+            <!-- Bingo Card Section -->
+            <section class="bingo-section" id="bingoSection" style="display: none;">
+                <div class="bingo-header">
+                    <h2>Your Bingo Card</h2>
+                    <div class="bingo-actions">
+                        <button id="editBtn" class="btn btn-secondary">Edit Resolutions</button>
+                        <button id="printBtn" class="btn btn-primary">Print Card</button>
+                    </div>
+                </div>
+                
+                <div class="bingo-card-wrapper">
+                    <div class="bingo-card-title">
+                        <span class="title-decoration">🎊</span>
+                        <h3>Happy New Year!</h3>
+                        <span class="title-decoration">🎉</span>
+                    </div>
+                    <div class="bingo-card" id="bingoCard">
+                        <!-- Bingo card will be generated here -->
+                    </div>
+                    <div class="bingo-card-footer">
+                        <div class="confetti confetti-1">✨</div>
+                        <div class="confetti confetti-2">⭐</div>
+                        <div class="confetti confetti-3">🎈</div>
+                        <div class="confetti confetti-4">🎊</div>
+                        <div class="confetti confetti-5">🎉</div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
